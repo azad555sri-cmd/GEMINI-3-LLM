@@ -4,7 +4,7 @@ import os
 import pathlib
 import textwrap 
 
-os.environ['GEMINI_API_KEY'] = 'AIzaSyDf3OJ0GmCedMk-Wsr1rE81fZfB8y9aBS8' 
+os.environ['GEMINI_API_KEY'] = '' 
 
 import google.generativeai as genai
 genai.configure(api_key=os.environ['GEMINI_API_KEY'])
@@ -37,4 +37,5 @@ submit = st.button('Generate Response about the image using Gemini-3 LLM')
 if submit:
       responce = get_gemini_response(input,image)
       st.subheader("Gemini-3 LLM Response:")
+
       st.write(responce)
